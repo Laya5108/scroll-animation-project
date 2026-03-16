@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ITZ FIZZ - Premium Scroll Experience</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <!-- Background Layers -->
+    <div class="bg-layer bg-layer-1"></div>
+    <div class="bg-layer bg-layer-2"></div>
+    <div class="bg-layer bg-layer-3"></div>
+
+    <!-- Main Content -->
+    <h1 class="headline" aria-label="Welcome Itz Fizz">
+  <span class="word">
+    <span>W</span><span>E</span><span>L</span><span>C</span><span>O</span><span>M</span><span>E</span>
+  </span>
+  <span class="word">
+    <span>I</span><span>T</span><span>Z</span>
+  </span>
+  <span class="word">
+    <span>F</span><span>I</span><span>Z</span><span>Z</span>
+  </span>
+</h1>
+
+      <div class="stats-grid" role="group" aria-label="Key Statistics">
+        <div class="stat-card" data-value="150+" data-label="Projects">
+          <span class="stat-number">150+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-card" data-value="89" data-label="Clients">
+          <span class="stat-number">89</span>
+          <span class="stat-label">Clients</span>
+        </div>
+        <div class="stat-card" data-value="24" data-label="Awards">
+          <span class="stat-number">24</span>
+          <span class="stat-label">Awards</span>
+        </div>
+        <div class="stat-card" data-value="5" data-label="Years">
+          <span class="stat-number">5</span>
+          <span class="stat-label">Years</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Premium Central Visual -->
+    <div class="visual-container" role="img" aria-label="Premium futuristic vehicle">
+      <div class="futuristic-car">
+        <div class="car-body">
+          <div class="car-top"></div>
+          <div class="car-windows"></div>
+          <div class="car-glow"></div>
+        </div>
+        <div class="car-wheels">
+          <div class="wheel front"></div>
+          <div class="wheel rear"></div>
+        </div>
+        <div class="car-trail"></div>
+      </div>
+    </div>
+
+    <!-- Scroll Prompt -->
+    <div class="scroll-prompt">
+      <div class="scroll-indicator"></div>
+      <span>SCROLL TO EXPLORE</span>
+    </div>
+  </section>
+
+  <!-- Content Section -->
+  <main class="content-section">
+    <div class="content-container">
+      <h2>Premium Motion Design</h2>
+      <p class="lead-text">
+        Experience cinematic scroll interactions crafted with precision. Every movement is tied to your scroll, creating fluid, award-winning motion that feels alive.
+      </p>
+      <div class="feature-grid">
+        <div class="feature">
+          <h3>Fluid Scroll</h3>
+          <p>Perfectly synced to scroll progress using GSAP ScrollTrigger scrub.</p>
+        </div>
+        <div class="feature">
+          <h3>3D Depth</h3>
+          <p>Layered parallax with realistic transforms and perspective.</p>
+        </div>
+        <div class="feature">
+          <h3>Performance</h3>
+          <p>60fps animations using only transforms for hardware acceleration.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- GSAP Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
